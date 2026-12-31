@@ -2790,239 +2790,6 @@
       </div>
     </section>
 
-    <!-- ─── Technical Expertise Grid (Concise + Interactive Tap) ─── -->
-    <section class="skills-section" id="expertise">
-      <div class="skills-header-row">
-        <div class="section-head" style="margin-bottom: 0;">
-          <div class="section-eyebrow">Skills & Capabilities</div>
-          <h2 class="section-title">Technical Expertise & Core Competencies</h2>
-          <p class="section-desc">Short & concise domain summary. Tap any domain to explore deep-dive focus details, tooling & production scale.</p>
-        </div>
-        <button id="toggleAllSkillsBtn" class="btn btn-secondary btn-sm" onclick="toggleAllSkills()" style="align-self: flex-end;">
-          <span>Expand All Details ▾</span>
-        </button>
-      </div>
-
-      <div class="skills-grid">
-        <!-- Languages & Core Runtime -->
-        <div class="skill-box" onclick="toggleSkill(this)">
-          <div class="skill-box-head">
-            <h3 class="skill-cat-title">⚡️ Languages & Core</h3>
-            <span class="skill-cat-badge">Core Systems</span>
-          </div>
-          <p class="skill-summary">Deep Swift internals, memory layout, ARC triage, and modern concurrency.</p>
-          <div class="skill-pills">
-            <span class="skill-pill highlight">Swift (Expert)</span>
-            <span class="skill-pill highlight">Swift Concurrency</span>
-            <span class="skill-pill">Memory Optimization</span>
-            <span class="skill-pill">Instruments</span>
-          </div>
-
-          <!-- Expandable Focus Drawer -->
-          <div class="skill-focus-drawer">
-            <div class="focus-detail-label">Deep Tooling & Protocols</div>
-            <div class="focus-detail-pills">
-              <span class="skill-pill">Objective-C</span>
-              <span class="skill-pill">Actors & TaskGroups</span>
-              <span class="skill-pill">Retain Cycle Triage</span>
-              <span class="skill-pill">RunLoop Internals</span>
-              <span class="skill-pill">Symbolication</span>
-              <span class="skill-pill">LLVM & Clang</span>
-            </div>
-            <div class="focus-detail-label">Production Impact</div>
-            <p class="focus-detail-text">Improved crash-free sessions from 97.5% to 99.9% through modularization, runtime instrumentation, startup optimization, and production monitoring.</p>
-          </div>
-
-          <button class="skill-toggle-btn" type="button" aria-label="Toggle details">
-            <span class="skill-toggle-text">Focus details</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-        </div>
-
-        <!-- Apple Frameworks & Client Native -->
-        <div class="skill-box" onclick="toggleSkill(this)">
-          <div class="skill-box-head">
-            <h3 class="skill-cat-title">📱 Apple Ecosystem</h3>
-            <span class="skill-cat-badge">Client Native</span>
-          </div>
-          <p class="skill-summary">Native Apple frameworks delivering silky 120Hz ProMotion consumer experiences.</p>
-          <div class="skill-pills">
-            <span class="skill-pill highlight">SwiftUI</span>
-            <span class="skill-pill highlight">UIKit</span>
-            <span class="skill-pill highlight">AVFoundation</span>
-            <span class="skill-pill">StoreKit 2</span>
-          </div>
-
-          <!-- Expandable Focus Drawer -->
-          <div class="skill-focus-drawer">
-            <div class="focus-detail-label">Frameworks & Tooling</div>
-            <div class="focus-detail-pills">
-              <span class="skill-pill">Combine</span>
-              <span class="skill-pill">Network.framework</span>
-              <span class="skill-pill">Core Data</span>
-              <span class="skill-pill">CoreGraphics</span>
-              <span class="skill-pill">MetricKit</span>
-              <span class="skill-pill">PushKit</span>
-            </div>
-            <div class="focus-detail-label">Production Impact</div>
-            <p class="focus-detail-text">Built high-conversion StoreKit 2 paywalls, low-latency AVPlayer playback engines, and modular design systems.</p>
-          </div>
-
-          <button class="skill-toggle-btn" type="button" aria-label="Toggle details">
-            <span class="skill-toggle-text">Focus details</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-        </div>
-
-        <!-- Systems Architecture & Platform -->
-        <div class="skill-box" onclick="toggleSkill(this)">
-          <div class="skill-box-head">
-            <h3 class="skill-cat-title">🏛️ Systems Architecture</h3>
-            <span class="skill-cat-badge">Platform Scale</span>
-          </div>
-          <p class="skill-summary">Decoupled modular foundations engineered for multi-team scale and velocity.</p>
-          <div class="skill-pills">
-            <span class="skill-pill highlight">Modular Architecture</span>
-            <span class="skill-pill highlight">Server-Driven UI (SDUI)</span>
-            <span class="skill-pill">Clean Architecture</span>
-            <span class="skill-pill">Multi-Tier Caching</span>
-          </div>
-
-          <!-- Expandable Focus Drawer -->
-          <div class="skill-focus-drawer">
-            <div class="focus-detail-label">Architectural Patterns</div>
-            <div class="focus-detail-pills">
-              <span class="skill-pill">Micro-features</span>
-              <span class="skill-pill">Dependency Injection</span>
-              <span class="skill-pill">Offline-First Sync</span>
-              <span class="skill-pill">SDK Engineering</span>
-              <span class="skill-pill">XCFrameworks</span>
-            </div>
-            <div class="focus-detail-label">Production Impact</div>
-            <p class="focus-detail-text">Architected dynamic checkout SDUI at Paytm without App Store binary updates; scaled modular codebase across 15+ engineers.</p>
-          </div>
-
-          <button class="skill-toggle-btn" type="button" aria-label="Toggle details">
-            <span class="skill-toggle-text">Focus details</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-        </div>
-
-        <!-- Video Streaming & Performance -->
-        <div class="skill-box" onclick="toggleSkill(this)">
-          <div class="skill-box-head">
-            <h3 class="skill-cat-title">🎥 Video & Networking</h3>
-            <span class="skill-cat-badge">High Concurrency</span>
-          </div>
-          <p class="skill-summary">Low-latency streaming and bandwidth optimization under massive concurrent scale.</p>
-          <div class="skill-pills">
-            <span class="skill-pill highlight">HLS / DASH Streaming</span>
-            <span class="skill-pill highlight">H.265 / HEVC</span>
-            <span class="skill-pill">Prefetch & Caching</span>
-            <span class="skill-pill">Bandwidth Reduction</span>
-          </div>
-
-          <!-- Expandable Focus Drawer -->
-          <div class="skill-focus-drawer">
-            <div class="focus-detail-label">Streaming & Optimization</div>
-            <div class="focus-detail-pills">
-              <span class="skill-pill">Adaptive Bitrate (ABR)</span>
-              <span class="skill-pill">Chunked Transfer</span>
-              <span class="skill-pill">Network Quality Estimation</span>
-              <span class="skill-pill">Zero Frame Drop</span>
-              <span class="skill-pill">CDN Tuning</span>
-            </div>
-            <div class="focus-detail-label">Production Impact</div>
-            <p class="focus-detail-text">Saved $1M+ annually in bandwidth costs for Moj (300M MAU) while increasing video playback success rate to 99.8%.</p>
-          </div>
-
-          <button class="skill-toggle-btn" type="button" aria-label="Toggle details">
-            <span class="skill-toggle-text">Focus details</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-        </div>
-
-        <!-- AI Tooling & Modern Workflows -->
-        <div class="skill-box" onclick="toggleSkill(this)">
-          <div class="skill-box-head">
-            <h3 class="skill-cat-title">🧠 AI Tooling & Workflows</h3>
-            <span class="skill-cat-badge">Agentic AI</span>
-          </div>
-          <p class="skill-summary">AI-assisted development pipelines and autonomous coding agent integration.</p>
-          <div class="skill-pills">
-            <span class="skill-pill highlight">Amazon Kiro</span>
-            <span class="skill-pill highlight">Model Context Protocol (MCP)</span>
-            <span class="skill-pill">Claude Code</span>
-            <span class="skill-pill">AI Dev Workflows</span>
-          </div>
-
-          <!-- Expandable Focus Drawer -->
-          <div class="skill-focus-drawer">
-            <div class="focus-detail-label">AI Stack & Tooling</div>
-            <div class="focus-detail-pills">
-              <span class="skill-pill">Design-to-Code Automation</span>
-              <span class="skill-pill">Prompt Engineering</span>
-              <span class="skill-pill">Automated Triage</span>
-              <span class="skill-pill">Developer Velocity Systems</span>
-            </div>
-            <div class="focus-detail-label">Production Impact</div>
-            <p class="focus-detail-text">Delivered internal CSAT analytics portal using Amazon Kiro at SonyLiv; integrated MCP tooling for high-speed engineering iterations.</p>
-          </div>
-
-          <button class="skill-toggle-btn" type="button" aria-label="Toggle details">
-            <span class="skill-toggle-text">Focus details</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-        </div>
-
-        <!-- Leadership & Scale -->
-        <div class="skill-box" onclick="toggleSkill(this)">
-          <div class="skill-box-head">
-            <h3 class="skill-cat-title">👥 Leadership & Operations</h3>
-            <span class="skill-cat-badge">Leadership</span>
-          </div>
-          <p class="skill-summary">Team growth, technical roadmap execution, and production operational rigor.</p>
-          <div class="skill-pills">
-            <span class="skill-pill highlight">Team Leadership (15+ Eng)</span>
-            <span class="skill-pill highlight">Roadmap Execution</span>
-            <span class="skill-pill">Hiring & Mentorship</span>
-            <span class="skill-pill">Production Rigor</span>
-          </div>
-
-          <!-- Expandable Focus Drawer -->
-          <div class="skill-focus-drawer">
-            <div class="focus-detail-label">Practices & Infrastructure</div>
-            <div class="focus-detail-pills">
-              <span class="skill-pill">Cross-Functional Alignment</span>
-              <span class="skill-pill">GitHub Actions / Codemagic</span>
-              <span class="skill-pill">Fastlane Automation</span>
-              <span class="skill-pill">Blameless Post-Mortems</span>
-              <span class="skill-pill">OKRs & Coaching</span>
-            </div>
-            <div class="focus-detail-label">Production Impact</div>
-            <p class="focus-detail-text">Mentored engineers across SonyLiv, ShareChat, and Groupon; managed end-to-end App Store release lifecycle under high-stakes live sports events.</p>
-          </div>
-
-          <button class="skill-toggle-btn" type="button" aria-label="Toggle details">
-            <span class="skill-toggle-text">Focus details</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-        </div>
-      </div>
-    </section>
-
 
     <!-- ─── Events & Conferences Attended ─── -->
     <section class="events-attended-section" id="events">
@@ -3552,6 +3319,178 @@
           </div>
         </div>
       </article>
+      </div>
+    </section>
+
+    <!-- ─── Technical Expertise Grid (Synced with Rahul_Goel_Resume_EM) ─── -->
+    <section class="skills-section" id="expertise">
+      <div class="skills-header-row">
+        <div class="section-head" style="margin-bottom: 0;">
+          <div class="section-eyebrow">Skills &amp; Capabilities</div>
+          <h2 class="section-title">Technical Expertise &amp; Core Competencies</h2>
+          <p class="section-desc">Synced with my Engineering Manager resume. Tap any domain to explore detailed capabilities &amp; production impact.</p>
+        </div>
+        <button id="toggleAllSkillsBtn" class="btn btn-secondary btn-sm" onclick="toggleAllSkills()" style="align-self: flex-end;">
+          <span>Expand All Details ▾</span>
+        </button>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Engineering Leadership & Delivery -->
+        <div class="skill-box" onclick="toggleSkill(this)">
+          <div class="skill-box-head">
+            <h3 class="skill-cat-title">👥 Engineering Leadership &amp; Delivery</h3>
+            <span class="skill-cat-badge">Leadership</span>
+          </div>
+          <p class="skill-summary">Scaling cross-functional teams, roadmaps, and reliable production delivery.</p>
+          <div class="skill-pills">
+            <span class="skill-pill highlight">Team Building &amp; Hiring</span>
+            <span class="skill-pill highlight">Career Development</span>
+            <span class="skill-pill">Org &amp; Roadmap Planning</span>
+            <span class="skill-pill">Technical Strategy</span>
+          </div>
+          <div class="skill-focus-drawer">
+            <div class="focus-detail-label">Additional Competencies</div>
+            <div class="focus-detail-pills">
+              <span class="skill-pill">Performance Management</span>
+              <span class="skill-pill">Cross-Functional Execution (Product, Design, QA, SRE)</span>
+              <span class="skill-pill">SLA/SLO Governance</span>
+              <span class="skill-pill">Incident Management</span>
+            </div>
+            <div class="focus-detail-label">Production Impact</div>
+            <p class="focus-detail-text">Lead a cross-functional team of 15 engineers across mobile (iOS, Android), backend services, and agentic FE platform initiatives at SonyLiv.</p>
+          </div>
+          <button class="skill-toggle-btn" type="button" aria-label="Toggle details">
+            <span class="skill-toggle-text">Focus details</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+        </div>
+
+        <!-- Backend, APIs & Platform Systems -->
+        <div class="skill-box" onclick="toggleSkill(this)">
+          <div class="skill-box-head">
+            <h3 class="skill-cat-title">⚙️ Backend, APIs &amp; Platform Systems</h3>
+            <span class="skill-cat-badge">Full-Stack BE</span>
+          </div>
+          <p class="skill-summary">High-concurrency APIs, caching, databases, streaming infra, and observability.</p>
+          <div class="skill-pills">
+            <span class="skill-pill highlight">REST &amp; GraphQL APIs</span>
+            <span class="skill-pill highlight">gRPC</span>
+            <span class="skill-pill highlight">Microservices</span>
+            <span class="skill-pill">Redis &amp; Multi-Tier Caching</span>
+          </div>
+          <div class="skill-focus-drawer">
+            <div class="focus-detail-label">Platform &amp; Observability</div>
+            <div class="focus-detail-pills">
+              <span class="skill-pill">Backend-for-Frontend (BFF)</span>
+              <span class="skill-pill">API Gateway</span>
+              <span class="skill-pill">Rate Limiting</span>
+              <span class="skill-pill">Database Design (SQL/NoSQL)</span>
+              <span class="skill-pill">Event Ingestion Pipelines</span>
+              <span class="skill-pill">Video Streaming (HLS/DASH, ABR, CDN)</span>
+              <span class="skill-pill">Server-Driven UI</span>
+              <span class="skill-pill">Observability &amp; Monitoring (Prometheus, Grafana)</span>
+            </div>
+            <div class="focus-detail-label">Production Impact</div>
+            <p class="focus-detail-text">Delivered 25% ($1M+ annual) streaming infra cost savings at ShareChat, 10M+ daily event ingestion at Groupon, and an end-to-end CSAT platform at SonyLiv.</p>
+          </div>
+          <button class="skill-toggle-btn" type="button" aria-label="Toggle details">
+            <span class="skill-toggle-text">Focus details</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+        </div>
+
+        <!-- Mobile & Cross-Platform -->
+        <div class="skill-box" onclick="toggleSkill(this)">
+          <div class="skill-box-head">
+            <h3 class="skill-cat-title">📱 Mobile &amp; Cross-Platform</h3>
+            <span class="skill-cat-badge">Client Apps</span>
+          </div>
+          <p class="skill-summary">Native iOS, Android, Flutter, and web portals architected for 300M+ users.</p>
+          <div class="skill-pills">
+            <span class="skill-pill highlight">iOS (Swift, Objective-C)</span>
+            <span class="skill-pill highlight">Android (Kotlin)</span>
+            <span class="skill-pill highlight">Flutter</span>
+            <span class="skill-pill">Web Portals</span>
+          </div>
+          <div class="skill-focus-drawer">
+            <div class="focus-detail-label">Frameworks &amp; Architecture</div>
+            <div class="focus-detail-pills">
+              <span class="skill-pill">UIKit</span>
+              <span class="skill-pill">SwiftUI</span>
+              <span class="skill-pill">AVFoundation</span>
+              <span class="skill-pill">Core Data</span>
+              <span class="skill-pill">Jetpack Compose</span>
+              <span class="skill-pill">Coroutines</span>
+              <span class="skill-pill">Modular &amp; Clean Architecture</span>
+              <span class="skill-pill">Offline-First Systems</span>
+            </div>
+            <div class="focus-detail-label">Production Impact</div>
+            <p class="focus-detail-text">Improved crash-free sessions from 97.5% to 99.9% at SonyLiv and reduced shared feature effort by 30% via Flutter at Groupon.</p>
+          </div>
+          <button class="skill-toggle-btn" type="button" aria-label="Toggle details">
+            <span class="skill-toggle-text">Focus details</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+        </div>
+
+        <!-- Agentic FE Platform & AI Dev Tooling -->
+        <div class="skill-box" onclick="toggleSkill(this)">
+          <div class="skill-box-head">
+            <h3 class="skill-cat-title">🧠 Agentic FE Platform &amp; AI Dev Tooling</h3>
+            <span class="skill-cat-badge">Agentic AI</span>
+          </div>
+          <p class="skill-summary">AI-native developer tooling and agentic workflows accelerating delivery velocity.</p>
+          <div class="skill-pills">
+            <span class="skill-pill highlight">Agentic Workflows</span>
+            <span class="skill-pill highlight">MCP</span>
+            <span class="skill-pill highlight">Amazon Kiro</span>
+            <span class="skill-pill">Claude Code</span>
+          </div>
+          <div class="skill-focus-drawer">
+            <div class="focus-detail-label">AI Tooling &amp; Workflows</div>
+            <div class="focus-detail-pills">
+              <span class="skill-pill">Agentic FE Platform Architecture</span>
+              <span class="skill-pill">Design-to-Code Automation</span>
+              <span class="skill-pill">AI-Assisted SDLC</span>
+            </div>
+            <div class="focus-detail-label">Production Impact</div>
+            <p class="focus-detail-text">Leading the Agentic FE Platform charter across teams at SonyLiv and delivered an internal CSAT analytics platform using Amazon Kiro.</p>
+          </div>
+          <button class="skill-toggle-btn" type="button" aria-label="Toggle details">
+            <span class="skill-toggle-text">Focus details</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+        </div>
+
+        <!-- DevOps & Mobile Tooling -->
+        <div class="skill-box" onclick="toggleSkill(this)">
+          <div class="skill-box-head">
+            <h3 class="skill-cat-title">🛠️ DevOps &amp; Mobile Tooling</h3>
+            <span class="skill-cat-badge">CI/CD &amp; Tooling</span>
+          </div>
+          <p class="skill-summary">Automated builds, profiling, testing, and release pipelines across mobile teams.</p>
+          <div class="skill-pills">
+            <span class="skill-pill highlight">Xcode</span>
+            <span class="skill-pill highlight">Android Studio</span>
+            <span class="skill-pill highlight">GitHub Actions</span>
+            <span class="skill-pill">Fastlane</span>
+          </div>
+          <div class="skill-focus-drawer">
+            <div class="focus-detail-label">Profiling &amp; Release Tools</div>
+            <div class="focus-detail-pills">
+              <span class="skill-pill">Instruments</span>
+              <span class="skill-pill">Codemagic</span>
+              <span class="skill-pill">Tuist</span>
+            </div>
+            <div class="focus-detail-label">Production Impact</div>
+            <p class="focus-detail-text">Established automated CI/CD pipelines using GitHub Actions and Codemagic with sanity and UI test suites at ShareChat.</p>
+          </div>
+          <button class="skill-toggle-btn" type="button" aria-label="Toggle details">
+            <span class="skill-toggle-text">Focus details</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+        </div>
       </div>
     </section>
 
