@@ -1,14 +1,17 @@
-# Rahul Goel - Engineering Leadership and iOS Platforms
+# Rahul Goel - Senior Engineering Manager (Mobile, Backend & Agentic FE Platforms)
 
-Rahul Goel is a Senior Engineering Manager based in Bengaluru, India, with 13+ years of experience according to his resume. His work includes mobile platforms at SonyLIV, ShareChat/Moj, Groupon, Paytm and Myntra/Jabong.
+Rahul Goel is a Full-Stack Senior Engineering Manager based in Bengaluru, India, with 13 years of experience scaling mobile (iOS, Android, Flutter), backend, and agentic frontend (FE) platforms to 300M+ users across SonyLiv, ShareChat/Moj, Groupon, Paytm, and Myntra/Jabong.
 
 ## Main pages
-- [Portfolio](https://therahulgoel.github.io/): professional experience, speaking, projects and events.
-- [Professional summary and sources](https://therahulgoel.github.io/llms-full.txt): resume-supported experience and linked event evidence.
+- [Portfolio](https://therahulgoel.github.io/): experience, systems architecture, speaking, open source, events, and technical expertise.
+- [Resume (EM PDF)](https://therahulgoel.github.io/resumes/Rahul_Goel_Resume_EM.pdf): latest Engineering Manager resume.
+- [Full professional summary and sources](https://therahulgoel.github.io/llms-full.txt): detailed resume-supported experience, technical stack, and linked event evidence.
 - [iOS system design](https://github.com/therahulgoel/ios-system-design): public architecture guides.
-- [Reading shelf](https://therahulgoel.github.io/books.html).
+- [Book Rack](https://therahulgoel.github.io/books.html): interactive 3D bookshelf of 23 curated books.
+- [Travel Map](https://therahulgoel.github.io/travel.html): interactive map of 13 visited places across India.
 
 ## Recent highlights
+- Leads a 15-engineer cross-functional team at SonyLiv (Apps & Backend Platform), including the Agentic FE Platform charter (MCP, Amazon Kiro, Claude Code, design-to-code) and an internal CSAT analytics platform.
 - Guest speaker representing SonyLIV at Apple Developer's WWDC26 recap in Bengaluru: https://lnkd.in/p/gibDY6m4
 - Panelist at Swift Bengaluru's Beyond Login event at Okta, 16 October 2026: https://www.linkedin.com/feed/update/urn:li:activity:7516362397062787072/
 - ScamSense ranked #6 at the community-led Bengaluru hackathon, 10 October 2026: https://devday-bengaluru-build-board.hello429616.chatgpt.site/projects/124d1287-5b0f-4c60-831e-83f62e3d8ca8
@@ -16,5 +19,7 @@ Rahul Goel is a Senior Engineering Manager based in Bengaluru, India, with 13+ y
 ## Contact
 - Email: therahulgoel@gmail.com
 - LinkedIn: https://linkedin.com/in/therahulgoel
+- GitHub: https://github.com/therahulgoel
+- Medium: https://therahulgoel.medium.com
 
-Last reviewed: 25 November 2026. This optional summary is not a search-indexing requirement or a guarantee of AI citations.
+Last reviewed: 31 December 2026. This optional summary provides structured context for AI search and answer engines.
