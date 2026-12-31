@@ -26,7 +26,7 @@ Company audience and transaction figures describe platform context, not the volu
 - Portfolio and full event timeline: https://therahulgoel.github.io/
 - iOS system design repository: https://github.com/therahulgoel/ios-system-design
 - Reading shelf: https://therahulgoel.github.io/books.html
-- Resume: https://therahulgoel.github.io/Rahul_Goel_Resume.pdf
+- Resume: https://therahulgoel.github.io/resumes/Rahul_Goel_Resume_EM.pdf
 - LinkedIn: https://linkedin.com/in/therahulgoel
 - GitHub: https://github.com/therahulgoel
 - Medium: https://therahulgoel.medium.com

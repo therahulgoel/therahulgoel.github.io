@@ -1,0 +1,36 @@
+name: Manual Google Maps Travel Sync
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-travel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync Google Maps shared list
+        env:
+          GOOGLE_MAPS_LIST_URL: ${{ vars.GOOGLE_MAPS_LIST_URL }}
+        run: python3 scripts/sync_travel.py
+
+      - name: Commit and push if places changed
+        run: |
+          if [ -n "$(git status --porcelain assets/travel/places.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add assets/travel/places.json
+            git commit -m "chore(travel): weekly sync of visited places"
+            git push
+          else
+            echo "No new places to commit."
+          fi
